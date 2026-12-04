@@ -73,7 +73,7 @@ I'm **Daniel Oluwaseyi Bankole**, but everyone calls me Seyi. I study Mechatroni
 ### 📈 Contribution Graph
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph-gold-gamma.vercel.app/graph?username=SeyiBuilds&bg_color=00000000&color=1f9c8f&line=1f9c8f&point=c9d1d9&area=true&hide_border=true" alt="activity graph" />
+  <img width="100%" src="https://raw.githubusercontent.com/SeyiBuilds/SeyiBuilds/output/activity-graph.svg" alt="SeyiBuilds contribution graph, last 31 days" />
 </p>
 
 ### 💭 Dev Quote
